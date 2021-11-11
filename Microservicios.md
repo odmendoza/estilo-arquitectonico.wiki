@@ -2,6 +2,6 @@ Los microservicios son tanto una arquitectura como un enfoque para escribir soft
 
 Este enfoque para el desarrollo de software valora la granularidad, la ligereza y la capacidad de compartir procesos similares en múltiples aplicaciones. Es un componente importante para optimizar el desarrollo de aplicaciones hacia un modelo nativo de la nube.
 
-¿Por qué utilizar una infraestructura basada en microservicios?
+## ¿Por qué utilizar una infraestructura basada en microservicios?
 
 El objetivo princial es entregar software de calidad, más rápido. El uso de microservicios es un medio para ese fin, pero también hay otras consideraciones. Dividir sus aplicaciones en microservicios no es suficiente, debe administrarlas, orquestarlas y manejar los datos que crean y modifican.
